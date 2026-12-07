@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <title>Fen Bilimleri | Görsel Keşif</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 28px 18px 36px;
+      font-family: Arial, Helvetica, sans-serif; color: #f5f8ff;
+      background: radial-gradient(ellipse at top, #17345c 0%, #09182d 48%, #050b16 100%);
+    }
+    main { max-width: 1120px; margin: 0 auto; }
+    header { text-align: center; margin: 4px 0 26px; }
+    .eyebrow { color: #91c9ff; font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+    h1 { margin: 9px 0 8px; font-size: clamp(25px, 4vw, 38px); }
+    header p { margin: 0; color: #bdcce0; font-size: 15px; }
+    .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .panel {
+      overflow: hidden; border: 1px solid rgba(164,197,238,.22);
+      border-radius: 18px; background: rgba(12,27,48,.88);
+      box-shadow: 0 18px 45px rgba(0,0,0,.28);
+    }
+    .panel-head { padding: 17px 18px 12px; }
+    .number { color: #79baff; font-size: 11px; font-weight: 700; letter-spacing: .12em; }
+    h2 { margin: 5px 0 5px; font-size: 20px; }
+    .desc { color: #bac9dc; margin: 0; font-size: 13px; line-height: 1.5; }
+    .media { width: 100%; aspect-ratio: 16 / 9; background: #020711; }
+    .media iframe, .media video { width: 100%; height: 100%; display: block; border: 0; }
+    .credit { padding: 12px 18px 16px; color: #91a7c2; font-size: 11px; line-height: 1.5; }
+    footer { text-align: center; color: #8095b1; font-size: 11px; margin-top: 20px; }
+    a { color: #9acbff; }
+    @media (max-width: 700px) {
+      body { padding: 20px 13px 28px; }
+      .panels { grid-template-columns: 1fr; gap: 15px; }
+      h2 { font-size: 19px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">7. Sınıf Fen Bilimleri</div>
+    <h1>Görsel Keşif: Sanat ve Uzay</h1>
+    <p>İki farklı dünyayı keşfetmeye hazır mısın?</p>
+  </header>
+
+  <section class="panels" aria-label="İki video penceresi">
+    <article class="panel">
+      <div class="panel-head">
+        <div class="number">1. PENCERE</div>
+        <h2>Suyun Üzerinde Ebru Sanatı</h2>
+        <p class="desc">Boyaların su yüzeyinde oluşturduğu renkli desenleri izle.</p>
+      </div>
+      <div class="media">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/bK0JULY758A"
+          title="Ebru sanatı videosu"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+      <div class="credit">Video kaynağı: Kullanıcının sağladığı YouTube bağlantısı.</div>
+    </article>
+
+    <article class="panel">
+      <div class="panel-head">
+        <div class="number">2. PENCERE</div>
+        <h2>Samanyolu'na Yolculuk</h2>
+        <p class="desc">NASA'nın Samanyolu galaksisini gösteren bilimsel görselleştirmesini izle.</p>
+      </div>
+      <div class="media">
+        <video controls playsinline preload="metadata">
+          <source src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020100/a020108/Galaxy-webmhd.webm" type="video/webm">
+          Tarayıcınız video oynatmayı desteklemiyor.
+        </video>
+      </div>
+      <div class="credit">Görselleştirme: NASA / Scientific Visualization Studio — <a href="https://science.nasa.gov/svs/milkyway-galaxy-zoom/" target="_blank" rel="noopener">NASA kaynak sayfası</a>.</div>
+    </article>
+  </section>
+
+  <footer>Fen Bilimleri • Görsel öğrenme etkinliği</footer>
+</main>
+</body>
+</html>
